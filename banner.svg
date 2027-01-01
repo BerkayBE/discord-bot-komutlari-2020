@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" role="img" aria-label="Discord sohbeti: -yardım yazılıyor, bot komut menüsünü gönderiyor">
+<style>
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#dbdee1;font-size:17px}
+.n{font-weight:600}.s{fill:#949ba4;font-size:14px}.c{font-family:Consolas,Menlo,monospace;font-size:16px;fill:#c9d4ff}
+.k{animation:12s infinite both}
+.u{animation-name:u}.y{animation-name:y}.b{animation-name:b}
+.r1{animation-name:r1}.r2{animation-name:r2}.r3{animation-name:r3}
+.d circle{animation:d 1s infinite}.d circle:nth-child(2){animation-delay:.15s}.d circle:nth-child(3){animation-delay:.3s}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes u{0%,6%{opacity:0;transform:translateY(8px)}9%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes y{0%,11%{opacity:0}13%,23%{opacity:1}25%,100%{opacity:0}}
+@keyframes b{0%,24%{opacity:0;transform:translateY(8px)}28%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes r1{0%,30%{opacity:0}34%,96%{opacity:1}100%{opacity:0}}
+@keyframes r2{0%,37%{opacity:0}41%,96%{opacity:1}100%{opacity:0}}
+@keyframes r3{0%,44%{opacity:0}48%,96%{opacity:1}100%{opacity:0}}
+@keyframes d{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
+@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.k,.d circle,.cur{animation:none}.y{opacity:0}}
+</style>
+<rect width="860" height="330" rx="14" fill="#313338"/>
+<path d="M14 0h832a14 14 0 0 1 14 14v34H0V14A14 14 0 0 1 14 0z" fill="#2b2d31"/>
+<text x="24" y="31" class="n"><tspan fill="#80848e"># </tspan>bot-komut</text><text x="836" y="31" class="s" text-anchor="end">Eylül 2020</text>
+<g class="k u"><circle cx="46" cy="88" r="20" fill="#f0b232"/><path d="M38 97a8 7 0 0 1 16 0z" fill="#313338"/><circle cx="46" cy="83" r="5" fill="#313338"/>
+<text x="80" y="82" class="n" fill="#fff">BerkayBE</text><text x="80" y="106" class="c">-yardım</text></g>
+<g class="k y d"><circle cx="86" cy="150" r="5" fill="#b5bac1"/><circle cx="102" cy="150" r="5" fill="#b5bac1"/><circle cx="118" cy="150" r="5" fill="#b5bac1"/></g>
+<g class="k b"><circle cx="46" cy="156" r="20" fill="#5865f2"/><rect x="35" y="148" width="22" height="16" rx="5" fill="#fff"/><circle cx="41.500" cy="156" r="2.500" fill="#5865f2"/><circle cx="50.500" cy="156" r="2.500" fill="#5865f2"/>
+<text x="80" y="150" class="n">!BerkayBE__</text><rect x="186" y="136" width="40" height="18" rx="4" fill="#5865f2"/><text x="206" y="150" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#fff">BOT</text>
+<rect x="80" y="164" width="560" height="112" rx="5" fill="#2b2d31"/><rect x="80" y="164" width="5" height="112" rx="2" fill="#f0b232"/></g>
+<g class="k r1"><text x="104" y="194">🔨 Moderasyon</text><text x="370" y="194">⚙️ Sunucu ayarları</text></g>
+<g class="k r2"><text x="104" y="226">🎮 Eğlence ve logo</text><text x="370" y="226">📨 Davet takibi</text></g>
+<g class="k r3"><text x="104" y="258">🎉 Duyuru ve çekiliş</text><text x="370" y="258">ℹ️ Bilgi</text></g>
+<rect x="20" y="290" width="820" height="28" rx="8" fill="#383a40"/><rect class="cur" x="36" y="296" width="2" height="16" fill="#dbdee1"/><text x="46" y="310" class="s">#bot-komut kanalına mesaj gönder</text>
+</svg>
