@@ -25,6 +25,6 @@ exports.conf = {
 
 exports.help = {
   name: 'durum-değiş',
-  description: 'BOTUN DURUMUNU Değiştirirsiniz(Kodu Paylaşan Annesiz).',
+  description: 'BOTUN DURUMUNU Değiştirirsiniz.',
   usage: 'f!durum-değiş <durum>'
 };
